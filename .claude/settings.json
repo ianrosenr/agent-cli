@@ -16,5 +16,17 @@
   },
   "env": {
     "CLAUDE_CODE_SUBAGENT_MODEL": "opus"
+  },
+  "extraKnownMarketplaces": {
+    "irskills": {
+      "source": {
+        "source": "github",
+        "repo": "ianrosenr/Ian-Rosen-Skills"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "irs@irskills": true
   }
 }
